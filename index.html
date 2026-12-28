@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic Hardware</title>
+<meta name="description" content="Product-agnostic hardware compiler, electrical verifier, and interactive design workbench.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316181D' stroke-width='1.5'%3E%3Crect x='6' y='6' width='12' height='12'/%3E%3Cpath d='M9 6V3m6 3V3M9 21v-3m6 3v-3M6 9H3m3 6H3m18-6h-3m3 6h-3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/">agentic-hardware</a>
+  <nav class="nav" aria-label="Primary">
+    <a class="primary" href="/hwc/">Open hwc Workbench</a>
+    <a href="https://github.com/agentic-hardware/hwc">hwc Repository</a>
+    <a href="https://github.com/agentic-hardware">GitHub Organization</a>
+  </nav>
+</header>
+<main>
+  <h1>Agentic Hardware</h1>
+  <p class="lead">This organization builds product-agnostic compilers, electrical and isolation verifiers, and physics orchestration tools for electronic hardware design. The interactive <code>hwc</code> design workbench is published directly under <code>/hwc/</code> from the <code>agentic-hardware/hwc</code> repository.</p>
+
+  <div class="notice" role="status">
+    <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 5"/></svg>
+    <p><strong>ZERO POs PLACED.</strong> Gate <code>G0</code> is verified at commit <a class="mono" href="https://github.com/agentic-hardware/hwc/commit/3cfceda8d239eeb7cf4cbedda56344752e4b58a9">3cfceda</a>. No purchase order is allowed before gate <code>G4</code>.</p>
+  </div>
+
+  <section aria-labelledby="designs-heading">
+    <h2 id="designs-heading">Published workbench and reference designs</h2>
+    <p>Each link opens the static <code>/hwc/</code> snapshot or the matching source directory on GitHub. Nothing executes in your browser; run <code>make all</code> locally to reproduce the full verification suite.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Published workbench and reference designs">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Entry</th>
+            <th scope="col">Summary</th>
+            <th scope="col" class="num">G0 checks</th>
+            <th scope="col">Links</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">hwc Product Comparison</th>
+            <td>Cross-product <code>INV-3</code> generality matrix across 3 designs, 25 diagnostic codes, and 52 subcodes.</td>
+            <td class="num"><span class="pass">Verified G0</span></td>
+            <td class="links">
+              <a href="/hwc/#/compare">Compare view</a>
+              <a href="https://github.com/agentic-hardware/hwc">Source repository</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">OpenPhone Track B</th>
+            <td><code>full_netlist</code>, 6L FR-4 carrier, 5 hardware kill switches, 7 A3 schematic pages, 4 live <code>ngspice-45</code> decks.</td>
+            <td class="num">73 / 73</td>
+            <td class="links">
+              <a href="/hwc/#/openphone-track-b/overview">Overview</a>
+              <a href="/hwc/#/openphone-track-b/schematics">Schematics</a>
+              <a href="https://github.com/agentic-hardware/hwc/tree/main/designs/openphone-track-b">Source</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">OpenPhone Pocket EVT1</th>
+            <td><code>envelope</code>, 10L 2+6+2 HDI handset, 5 hardware kill switches, 15-part watertight <code>sculta</code> enclosure (11.00 mm nom).</td>
+            <td class="num">29 / 29</td>
+            <td class="links">
+              <a href="/hwc/#/openphone-pocket-evt1/overview">Overview</a>
+              <a href="/hwc/#/openphone-pocket-evt1/firmware/3d">Enclosure 3D</a>
+              <a href="https://github.com/agentic-hardware/hwc/tree/main/designs/openphone-pocket-evt1">Source</a>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">Reference USB-PD Sensor Hub</th>
+            <td><code>full_netlist</code>, 4L USB-C PD 9 V hub, 0 hardware kill switches (firmware-gated sensor bus), 5 A3 schematic pages, 1 live <code>ngspice-45</code> deck.</td>
+            <td class="num">46 / 46</td>
+            <td class="links">
+              <a href="/hwc/#/reference-usb-pd-sensor-hub/overview">Overview</a>
+              <a href="/hwc/#/reference-usb-pd-sensor-hub/schematics">Schematics</a>
+              <a href="https://github.com/agentic-hardware/hwc/tree/main/designs/reference-usb-pd-sensor-hub">Source</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Hosted on GitHub Pages from <a href="https://github.com/agentic-hardware/agentic-hardware.github.io">agentic-hardware.github.io</a> and <a href="https://github.com/agentic-hardware/hwc">agentic-hardware/hwc</a> (<code>/hwc/</code>).
+  </footer>
+</main>
+</body>
+</html>
